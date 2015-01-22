@@ -1,0 +1,1 @@
+	cat $path/temp/prayerUSA.html | tr '\n' '$' | tr '\r' ' '
