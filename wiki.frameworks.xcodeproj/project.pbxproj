@@ -68,7 +68,6 @@
 		F52206AE19A6AEC400A96AA4 /* Implicit-animation.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Implicit-animation.md"; sourceTree = "<group>"; };
 		F52206AF19A6AEC400A96AA4 /* Install-Android-environment.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Install-Android-environment.md"; sourceTree = "<group>"; };
 		F52206B019A6AEC400A96AA4 /* Install-Android-Lunarlander-example.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Install-Android-Lunarlander-example.md"; sourceTree = "<group>"; };
-		F52206B119A6AEC400A96AA4 /* Install-CoreAnimation-framework.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Install-CoreAnimation-framework.md"; sourceTree = "<group>"; };
 		F52206BC19A6AEC400A96AA4 /* Install-myOS-frameworks.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Install-myOS-frameworks.md"; sourceTree = "<group>"; };
 		F52206C019A6AEC400A96AA4 /* Install.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = Install.md; sourceTree = "<group>"; };
 		F52206C119A6AEC400A96AA4 /* Instant-animation.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Instant-animation.md"; sourceTree = "<group>"; };
@@ -107,12 +106,10 @@
 		F5EE5A881A71C68A00EDA5E5 /* Awk.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Awk.md; sourceTree = "<group>"; };
 		F5EE5A891A71C68A00EDA5E5 /* Compile-and-run-applications.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Compile-and-run-applications.md"; sourceTree = "<group>"; };
 		F5EE5A8A1A71C68A00EDA5E5 /* Compile-and-run-tools.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Compile-and-run-tools.md"; sourceTree = "<group>"; };
-		F5EE5A8B1A71C68A00EDA5E5 /* Compile-and-test-AppKit-examples.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Compile-and-test-AppKit-examples.md"; sourceTree = "<group>"; };
 		F5EE5A8C1A71C68A00EDA5E5 /* Design-guidelines.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Design-guidelines.md"; sourceTree = "<group>"; };
 		F5EE5A8D1A71C68A00EDA5E5 /* Grep.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Grep.md; sourceTree = "<group>"; };
 		F5EE5A901A71C68A00EDA5E5 /* Install-CoreFoundation-framework.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-CoreFoundation-framework.md"; sourceTree = "<group>"; };
 		F5EE5A911A71C68A00EDA5E5 /* Install-examples-libraries.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-examples-libraries.md"; sourceTree = "<group>"; };
-		F5EE5A921A71C68A00EDA5E5 /* Install-Foundation-framework.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-Foundation-framework.md"; sourceTree = "<group>"; };
 		F5EE5A951A71C68A00EDA5E5 /* Install-IOKit-framework.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-IOKit-framework.md"; sourceTree = "<group>"; };
 		F5EE5A961A71C68A00EDA5E5 /* Install-libffi-in-NDK-environment.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-libffi-in-NDK-environment.md"; sourceTree = "<group>"; };
 		F5EE5A971A71C68A00EDA5E5 /* Install-objc2-library.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-objc2-library.md"; sourceTree = "<group>"; };
@@ -176,7 +173,6 @@
 				F522069519A6AEC400A96AA4 /* Cocotron.md */,
 				F5EE5A891A71C68A00EDA5E5 /* Compile-and-run-applications.md */,
 				F5EE5A8A1A71C68A00EDA5E5 /* Compile-and-run-tools.md */,
-				F5EE5A8B1A71C68A00EDA5E5 /* Compile-and-test-AppKit-examples.md */,
 				F522069819A6AEC400A96AA4 /* Compositing.md */,
 				F522069919A6AEC400A96AA4 /* CoreAnimation.md */,
 				F522069A19A6AEC400A96AA4 /* CoreFoundation.md */,
@@ -203,10 +199,8 @@
 				F52206AE19A6AEC400A96AA4 /* Implicit-animation.md */,
 				F52206AF19A6AEC400A96AA4 /* Install-Android-environment.md */,
 				F52206B019A6AEC400A96AA4 /* Install-Android-Lunarlander-example.md */,
-				F52206B119A6AEC400A96AA4 /* Install-CoreAnimation-framework.md */,
 				F5EE5A901A71C68A00EDA5E5 /* Install-CoreFoundation-framework.md */,
 				F5EE5A911A71C68A00EDA5E5 /* Install-examples-libraries.md */,
-				F5EE5A921A71C68A00EDA5E5 /* Install-Foundation-framework.md */,
 				F5EE5A951A71C68A00EDA5E5 /* Install-IOKit-framework.md */,
 				F5EE5A961A71C68A00EDA5E5 /* Install-libffi-in-NDK-environment.md */,
 				F52206BC19A6AEC400A96AA4 /* Install-myOS-frameworks.md */,
