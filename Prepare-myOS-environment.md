@@ -5,8 +5,8 @@ Parent page: [[Install]]
 * Choose "Fixed size storage" and not "Dynamically expanding storage"
 * You might want to put the size for the Hard disk to be 10 GB instead of the default 8 GB.
 * In order to be able to ssh from mac to Ubunut virtual machine:
-    1. From menu, Click Virtual Machine > Preferences > Network > Host-only Networks, click on the add icon, then you should see vboxnet0
-    2. Click Settings > Network, click "Adapter 2" , click on "Enable Network Adapter", then choose Attached to: "Host-only Adapter", click OK.
+    1.From menu, Click Virtual Machine > Preferences > Network > Host-only Networks, click on the add icon, then you should see vboxnet0
+    2.Click Settings > Network, click "Adapter 2" , click on "Enable Network Adapter", then choose Attached to: "Host-only Adapter", click OK.
 
 ##Install
 * Install aptitude, which will be used in installing other packages later.
