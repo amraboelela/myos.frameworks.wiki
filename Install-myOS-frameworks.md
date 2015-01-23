@@ -1,6 +1,6 @@
 Parent page: [[Install]]
 
-##Prerequisites
+##Prerequisites (Ubuntu)
 
     $ sudo aptitude -y install libffcall1-dev libffcall1 libffi-dev libxml2-dev clang
     $ sudo aptitude -y install libtiff-dev libjpeg-dev
@@ -11,28 +11,9 @@ Parent page: [[Install]]
     * [[Install objc2 library]]
 
 ##Installing frameworks
-
-##Using install script
-
-* Usage:
     
-        frameworks/resources$ ./install.sh {scheme} {target}
-
-* **scheme:** Can be full, clean, if left empty it will be simple install
-    * **full:** To run first time configurations, install prerequisite packages, install Foundation framework, and use make clean
-    * **clean:** To run "make clean" before installing every framework (except Foundation)
-* **target:** Is either x11 or android, by default it is x11. If target parameter exist then scheme is required. 
-
-* Examples:
-    
-        frameworks$ ./install.sh full
-        frameworks$ ./install.sh clean
-        frameworks$ ./install.sh
-
-        frameworks/resources$ ./install.sh full android
-<font color="red"><b>Invalid example:</b></font>
-        
-        frameworks/resources$ ./install.sh android
+        myos/frameworks$ ./clean.sh
+        myos/frameworks$ ./build.sh
 
 ##One by one frameworks install
 

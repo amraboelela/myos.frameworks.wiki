@@ -7,6 +7,4 @@ Parent page: [[Install myOS frameworks]]
 
 2. Then run:
 
-        myos/frameworks/OpenGLES$ make clean
-        myos/frameworks/OpenGLES$ make
-        myos/frameworks/OpenGLES$ sudo make install
+        myos/frameworks$ ./build.sh

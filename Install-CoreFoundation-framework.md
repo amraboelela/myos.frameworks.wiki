@@ -6,6 +6,5 @@ Parent page: [[Install myOS frameworks]]
 
 2. Then run:
 
-        myos/frameworks/CoreFoundation$ make clean
-        myos/frameworks/CoreFoundation$ make
-        myos/frameworks/CoreFoundation$ sudo make install
+        myos/frameworks$ ./clean.sh
+        myos/frameworks$ ./build.sh

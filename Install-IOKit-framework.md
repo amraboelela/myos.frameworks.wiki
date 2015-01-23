@@ -6,9 +6,5 @@ Parent page: [[Install myOS frameworks]]
 
 * Install IOKit framework, by running:
 
-        myos/frameworks/IOKit/X11$ sudo cp *.h /usr/local/include/IOKit
-        myos/frameworks/IOKit/X11$ make clean
-        myos/frameworks/IOKit/X11$ make
-        myos/frameworks/IOKit/X11$ sudo make install
+        myos/frameworks$ ./build.sh
 
-* For Android environment use myos/frameworks/IOKit/Android instead.

@@ -3,17 +3,9 @@ Parent page: [[Install Android environment]]
 ##Using script
 ###Install frameworks
 
-* Install an app first time
+* Run an example
 
-        myos/android/frameworks/examples/UIKit/RedRectangle$ ./install.sh new
-
-* To install and run an app:
-
-        myos/android/frameworks/examples/UIKit/RedRectangle$ ./install.sh
-
-* To install and run with clean mode:
-
-        myos/android/frameworks/examples/UIKit/RedRectangle$ ./install.sh clean
+        myos/examples/UIKit/RedRectangle$ ./run.sh
 
 ##Install frameworks one by one
 * [[Install libobjc in NDK environment]]

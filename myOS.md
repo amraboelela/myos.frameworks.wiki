@@ -1,6 +1,6 @@
 Parent page: [[Home]]
 
-* xCode project located at myos/android/frameworks/frameworks.xcodeproj
+* xCode project located at myos/frameworks/frameworks.xcodeproj
 
 ##See also
 

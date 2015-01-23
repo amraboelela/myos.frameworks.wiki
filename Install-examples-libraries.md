@@ -1,15 +1,13 @@
 1. Run:
 
-        myOS/examples/libraries/HelloWorld$ make clean
-        myOS/examples/libraries/HelloWorld$ make
-        myOS/examples/libraries/HelloWorld$ sudo make install
+        myos/examples/tools/HelloWorld$ ./run.sh
 
 2. Check if it is successfully installed:
 
 2.1 Check The shared object library:
 
         ~$ cd /usr/local/lib
-        /usr/local/lib$ lh
+        /usr/local/lib$ ls
 
 - You should see:
 
