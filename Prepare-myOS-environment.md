@@ -107,11 +107,11 @@ Parent page: [[Install]]
 * Generate config.sh file:
   * Copy config.sh.CopyMe file:
 
-        `~/myos/sdk/scripts$ cp config.sh.CopyMe config.sh`
+        `~/myos/sdk$ cp config.sh.CopyMe config.sh`
 
   * Edit config.sh file and choose the right values for your environment by commenting and uncommenting lines, then save
 
-         `~/myos/sdk/scripts$ vim config.sh`
+         `~/myos/sdk$ vim config.sh`
 
 ##Xcode
 * Prepare your Xcode, check: [[Using Xcode]]

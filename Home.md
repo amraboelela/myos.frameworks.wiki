@@ -1,5 +1,5 @@
-* [[Base systems]]
 * [[Install]]
+* [[Base systems]]
 * [[Design]]
 * [[Frameworks]]
 * [[Examples]]
