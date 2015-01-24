@@ -91,8 +91,13 @@ Parent page: [[Install]]
 
 ##myOS
 
-        ~/develop/myos/ubuntu$ git clone git@github.com:amraboelela/myos.ubuntu.frameworks frameworks
-        ~/develop/myos/ubuntu$ git clone git@github.com:amraboelela/myos.ubuntu.frameworks.wiki wiki.frameworks
+        ~/myos$ git clone git@github.com:amraboelela/myos.frameworks frameworks
+        ~/myos$ git clone git@github.com:amraboelela/myos.applications applications
+        ~/myos$ git clone git@github.com:amraboelela/myos.sdk sdk
+        ~/myos$ git clone git@github.com:amraboelela/myos.examples examples
+        ~/myos$ git clone git@github.com:amraboelela/myos.myapps myapps
+        ~/myos$ git clone git@github.com:amraboelela/myos.libraries libraries
+        ~/myos$ git clone git@github.com:amraboelela/myos.frameworks.wiki wiki-frameworks
 
 ##Xcode
 * Prepare your Xcode, check: [[Using Xcode]]
