@@ -63,14 +63,13 @@ Parent page: [[Install]]
 
         ~$ mkdir develop
         ~$ cd develop/
-        ~/develop$ mkdir resources
-        ~/develop$ cd resources/
+        develop$ mkdir resources
+        develop$ cd resources/
 
 * Get the source code of gnustep frameworks:
 
-        ~/develop/resources$ svn co http://svn.gna.org/svn/gnustep/modules gnustep
+        resources$ svn co http://svn.gna.org/svn/gnustep/modules gnustep
     * If resources/gnustep already exists then:
-
 
         gnustep/core$ svn up
         gnustep/dev-libs$ svn up
@@ -81,13 +80,13 @@ Parent page: [[Install]]
 ##Chameleon
 - To get the latest Chameleon UIKit source code:
 
-        ~/develop/resources$ git clone git@github.com:BigZaphod/Chameleon.git Chameleon
+        resources$ git clone git@github.com:BigZaphod/Chameleon.git Chameleon
 
 ##Cocotron
 - To get the latest Cocotron source code:
 
         $ sudo apt-get install mercurial
-        ~/develop/resources$ hg clone https://code.google.com/p/cocotron/
+        resources$ hg clone https://code.google.com/p/cocotron/
 
 ##myOS
 
