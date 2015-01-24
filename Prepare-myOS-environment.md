@@ -28,42 +28,35 @@ Parent page: [[Install]]
         ~$ sudo aptitude -y install vim git-core git-doc git-gui git subversion lsb-core 
 
 ##Settings
-**1. Setup Git in Linux, check [[Git]]**
+* Setup Git in Linux, check [[Git]]
 
-**2. Set no need to put password when using sudo:**
+* Set no need to put password when using sudo:
 
-* Run:
+  * Run:
 
-        $ sudo visudo
+        `$ sudo visudo`
 
-* Add:
+  * Add:
 
-        amr ALL=NOPASSWD: ALL
+        `amr ALL=NOPASSWD: ALL`
 
-**3. Edit .bashrc file:**
+* Edit .bashrc file:
 
-* Run:
+  * Run:
 
-        ~$ sudo vim .bashrc
+        `~$ sudo vim .bashrc`
 
-* Add:
+  * Add:
 
-        alias lh='ls -ltrh'
-        export EDITOR="vim"
-        export MYOS_PATH=~/myos
+        `alias lh='ls -ltrh'`
 
-* Run:
+        `export EDITOR="vim"`
 
-        ~$ source .bashrc
+        `export MYOS_PATH=~/myos`
 
-**4. Generate config.sh file:**
-* Copy config.sh.CopyMe file:
+  * Run:
 
-        ~/myos/sdk/scripts$ cp config.sh.CopyMe config.sh 
-
-* Edit config.sh file and choose the write values for your environment by commenting and uncommenting lines, then save
-
-         ~/myos/sdk/scripts$ vim config.sh
+        `~$ source .bashrc`
 
 ##GNUstep
 * Create develop/resources directories:
@@ -110,6 +103,15 @@ Parent page: [[Install]]
         ~/myos$ git clone git@github.com:amraboelela/myos.myapps myapps
         ~/myos$ git clone git@github.com:amraboelela/myos.libraries libraries
         ~/myos$ git clone git@github.com:amraboelela/myos.frameworks.wiki wiki-frameworks
+
+* Generate config.sh file:
+  * Copy config.sh.CopyMe file:
+
+        `~/myos/sdk/scripts$ cp config.sh.CopyMe config.sh`
+
+  * Edit config.sh file and choose the write values for your environment by commenting and uncommenting lines, then save
+
+         `~/myos/sdk/scripts$ vim config.sh`
 
 ##Xcode
 * Prepare your Xcode, check: [[Using Xcode]]
