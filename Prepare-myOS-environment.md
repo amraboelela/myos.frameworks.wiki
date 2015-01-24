@@ -33,23 +33,29 @@ Parent page: [[Install]]
         ~$ sudo aptitude -y install vim git-core git-doc git-gui git subversion lsb-core 
 
 ##Settings
-* Set no need to put password when using sudo:
+**Set no need to put password when using sudo:**
+
+* Run:
 
         $ sudo visudo
-    * Add:
+
+* Add:
 
         amr ALL=NOPASSWD: ALL
-* Set vim as default editor:
+
+**Set vim as default editor:**
+
+* Run:
+
         ~$ sudo vim .bashrc
 
-    * Add:
+* Add:
 
         alias lh='ls -ltrh'
-        alias la='ls -a'
-        alias ll='ls -l'
         export EDITOR="vim"
 
-    * Run:
+* Run:
+
         ~$ source .bashrc
 
 ##GNUstep
