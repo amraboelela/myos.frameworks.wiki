@@ -43,7 +43,7 @@ Parent page: [[Install]]
 
         amr ALL=NOPASSWD: ALL
 
-**Set vim as default editor:**
+**Setup .bashrc file:**
 
 * Run:
 
@@ -58,6 +58,15 @@ Parent page: [[Install]]
 * Run:
 
         ~$ source .bashrc
+
+**config.sh file:**
+* Copy config.sh.CopyMe file:
+
+        ~/myos/sdk/scripts$ cp config.sh.CopyMe config.sh 
+
+* Edit config.sh file and choose the write values for your environment then save
+
+         ~/myos/sdk/scripts$ vim config.sh
 
 ##GNUstep
 * Create develop/resources directories:
