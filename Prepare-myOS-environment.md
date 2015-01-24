@@ -53,6 +53,7 @@ Parent page: [[Install]]
 
         alias lh='ls -ltrh'
         export EDITOR="vim"
+        export MYOS_PATH=~/myos
 
 * Run:
 
