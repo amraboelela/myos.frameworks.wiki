@@ -69,7 +69,8 @@ Parent page: [[Install]]
 * Get the source code of gnustep frameworks:
 
         resources$ svn co http://svn.gna.org/svn/gnustep/modules gnustep
-    * If resources/gnustep already exists then:
+
+* If resources/gnustep already exists then:
 
         gnustep/core$ svn up
         gnustep/dev-libs$ svn up
