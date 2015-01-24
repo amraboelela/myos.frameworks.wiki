@@ -79,17 +79,18 @@ Parent page: [[Install]]
 * To setup Git in Linux, check: [[Git]]
 
 ##Chameleon
-- To get the latest Chameleon UIKit source code:
+* To get the latest Chameleon UIKit source code:
 
         resources$ git clone git@github.com:BigZaphod/Chameleon.git Chameleon
 
 ##Cocotron
-- To get the latest Cocotron source code:
+* To get the latest Cocotron source code:
 
         $ sudo apt-get install mercurial
         resources$ hg clone https://code.google.com/p/cocotron/
 
 ##myOS
+* Clone myOS repositories:
 
         ~/myos$ git clone git@github.com:amraboelela/myos.frameworks frameworks
         ~/myos$ git clone git@github.com:amraboelela/myos.applications applications
