@@ -40,16 +40,15 @@ Parent page: [[Install]]
 
         amr ALL=NOPASSWD: ALL
 * Set vim as default editor:
-
         ~$ sudo vim .bashrc
-    * Add:
 
+    * Add:
         alias lh='ls -ltrh'
         alias la='ls -a'
         alias ll='ls -l'
         export EDITOR="vim"
-    * Run:
 
+    * Run:
         ~$ source .bashrc
 
 ##GNUstep
