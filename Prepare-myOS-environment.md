@@ -21,19 +21,16 @@ Parent page: [[Install]]
 
 * Now from your Mac terminal, you can do ssh:
 
-        ~$ ssh vuamr.local
-
-    RSA key fingerprint is 1e:86:83:15:ed:52:19:9d:39:35:f3:17:af:90:77:58.
-    Are you sure you want to continue connecting (yes/no)? yes
-    Warning: Permanently added 'vuamr.local,192.168.56.102' (RSA) to the list of known hosts.
-    amr@vuamr.local's password: 
+        ~$ ssh vuamr.local 
 
 * Then continue installing following packages:
 
         ~$ sudo aptitude -y install vim git-core git-doc git-gui git subversion lsb-core 
 
 ##Settings
-**Set no need to put password when using sudo:**
+**1. Setup Git in Linux, check [[Git]]**
+
+**2. Set no need to put password when using sudo:**
 
 * Run:
 
@@ -43,7 +40,7 @@ Parent page: [[Install]]
 
         amr ALL=NOPASSWD: ALL
 
-**Edit .bashrc file:**
+**3. Edit .bashrc file:**
 
 * Run:
 
@@ -59,7 +56,7 @@ Parent page: [[Install]]
 
         ~$ source .bashrc
 
-**Generate config.sh file:**
+**4. Generate config.sh file:**
 * Copy config.sh.CopyMe file:
 
         ~/myos/sdk/scripts$ cp config.sh.CopyMe config.sh 
@@ -84,9 +81,6 @@ Parent page: [[Install]]
 
         gnustep/core$ svn up
         gnustep/dev-libs$ svn up
-
-##Git
-* To setup Git in Linux, check: [[Git]]
 
 ##Chameleon
 * To get the latest Chameleon UIKit source code:
