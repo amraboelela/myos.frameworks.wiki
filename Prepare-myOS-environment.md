@@ -43,6 +43,7 @@ Parent page: [[Install]]
         ~$ sudo vim .bashrc
 
     * Add:
+
         alias lh='ls -ltrh'
         alias la='ls -a'
         alias ll='ls -l'
