@@ -90,6 +90,13 @@ Parent page: [[Install]]
         resources$ hg clone https://code.google.com/p/cocotron/
 
 ##myOS
+
+* Create myos directory:
+
+        ~$ mkdir myos
+        ~$ cd myos
+        ~/myos$
+
 * Clone myOS repositories:
 
         ~/myos$ git clone git@github.com:amraboelela/myos.frameworks frameworks
