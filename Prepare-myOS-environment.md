@@ -43,7 +43,7 @@ Parent page: [[Install]]
 
         amr ALL=NOPASSWD: ALL
 
-**Setup .bashrc file:**
+**Edit .bashrc file:**
 
 * Run:
 
@@ -59,12 +59,12 @@ Parent page: [[Install]]
 
         ~$ source .bashrc
 
-**config.sh file:**
+**Generate config.sh file:**
 * Copy config.sh.CopyMe file:
 
         ~/myos/sdk/scripts$ cp config.sh.CopyMe config.sh 
 
-* Edit config.sh file and choose the write values for your environment then save
+* Edit config.sh file and choose the write values for your environment by commenting and uncommenting lines, then save
 
          ~/myos/sdk/scripts$ vim config.sh
 
