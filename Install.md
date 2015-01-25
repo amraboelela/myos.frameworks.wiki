@@ -1,9 +1,9 @@
 Parent page: [[Home]]
 
 ##Ubuntu
-* [[Prepare myOS environment]]
-* [[Install myOS frameworks]]
-* [[Run examples of UIKit]]
+* [[Prepare myOS environment in Ubuntu]]
+* [[Install myOS frameworks in Ubuntu]]
+* [[Run examples of UIKit in Ubuntu]]
 
 ##Android
 * [[Preparing Android environment]]
