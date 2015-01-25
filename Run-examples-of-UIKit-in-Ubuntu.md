@@ -1,4 +1,4 @@
-Parent page: [[Install myOS frameworks]]
+Parent page: [[Install]]
 
 1. Compile and Run BigApple example:
 
