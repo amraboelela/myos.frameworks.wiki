@@ -12,10 +12,9 @@ Parent page: [[Install]]
 * Then install the following:
     * [[Install objc2 library in Ubuntu]]
 
-##Installing frameworks
+##Installing libraries and frameworks
     
-        myos/frameworks$ ./clean.sh
-        myos/frameworks$ ./build.sh
+        myos/sdk/scripts$ ./libs-build.sh
 
 ##One by one frameworks install
 
