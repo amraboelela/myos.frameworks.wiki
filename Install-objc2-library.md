@@ -1,4 +1,4 @@
-Parent page: [[Install myOS frameworks]]
+Parent page: [[Install myOS frameworks in Ubuntu]]
 
 * Make
 
