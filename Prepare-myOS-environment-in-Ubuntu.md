@@ -27,8 +27,6 @@ Parent page: [[Install]]
 
         ~$ sudo aptitude -y install vim git-core git-doc git-gui git subversion lsb-core 
 
-* Check http://askubuntu.com/questions/453787/access-guest-ubuntus-folder-from-host-mac-os-x
-
 ##Settings
 * Setup Git in Linux, check [[Git]]
 
