@@ -9,9 +9,9 @@ Parent page: [[Install]]
         $ sudo aptitude install -y libx11-dev libxt-dev libxtst-dev libcairo2-dev liblcms1-dev
         $ sudo aptitude install -y libgl1-mesa-dev libegl1-mesa-dev
 
-* Install those GNUstep packages:
-  * [[Install GNUstep Make package]]
-  * [[Install objc2 library in Ubuntu]]
+* [[Install GNUstep Make package]]
+
+* [[Install objc2 library in Ubuntu]]
 
 * Install myos frameworks:
     
