@@ -1,4 +1,4 @@
-Parent page: [[Install MyUIKit frameworks]]
+Parent page: [[Install myOS frameworks in Ubuntu]]
 
 * Read: gnustep/core/make/INSTALL
 
