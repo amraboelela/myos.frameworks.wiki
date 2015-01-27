@@ -75,17 +75,6 @@ Parent page: [[Install]]
         gnustep/core$ svn up
         gnustep/dev-libs$ svn up
 
-##Chameleon
-* To get the latest Chameleon UIKit source code:
-
-        resources$ git clone git@github.com:BigZaphod/Chameleon.git Chameleon
-
-##Cocotron
-* To get the latest Cocotron source code:
-
-        $ sudo apt-get install mercurial
-        resources$ hg clone https://code.google.com/p/cocotron/
-
 ##myOS
 
 * Create myos directory:
