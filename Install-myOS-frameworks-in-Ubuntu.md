@@ -17,17 +17,5 @@ Parent page: [[Install]]
     
         myos/frameworks$ ./build.sh
 
-##One by one frameworks install
-
-* [[Install Foundation framework]]
-* [[Install CoreFoundation framework]]
-* [[Install CoreGraphics framework]]
-* [[Install CoreText framework]]
-* [[Install IOKit framework]]
-* [[Install OpenGLES framework]]
-* [[Install CoreAnimation framework]]
-* [[Install CoreData framework]]
-* [[Install UIKit framework]]
-
 ##Testing frameworks installation
 * [[Check that frameworks are installed correctly]]
