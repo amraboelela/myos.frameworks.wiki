@@ -8,7 +8,7 @@ Parent page: [[Install]]
     * From menu, Click Virtual Machine > Preferences > Network > Host-only Networks, click on the add icon, then you should see vboxnet0
     * Click Settings > Network, click "Adapter 2" , click on "Enable Network Adapter", then choose Attached to: "Host-only Adapter", click OK.
 
-##Install
+##Install required packages
 * Install aptitude, which will be used in installing other packages later.
 
         $ sudo apt-get update
