@@ -3,9 +3,7 @@ Parent page: [[Install]]
 ##Prerequisites (Ubuntu)
 
     $ sudo aptitude -y install clang
-    $ sudo aptitude -y install libz-dev
-
-    $ sudo aptitude -y install libicu-dev
+    $ sudo aptitude -y install libz-dev libicu-dev
     $ sudo aptitude -y install libffcall1-dev libffcall1 libffi-dev libxml2-dev clang
     $ sudo aptitude -y install libtiff-dev libjpeg-dev
     $ sudo aptitude -y install libx11-dev libxt-dev libxtst-dev libcairo2-dev liblcms1-dev
