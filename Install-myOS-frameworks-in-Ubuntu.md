@@ -16,6 +16,3 @@ Parent page: [[Install]]
 * Install myos frameworks:
     
         myos/frameworks$ ./build.sh
-
-##Testing frameworks installation
-* [[Check that frameworks are installed correctly]]
