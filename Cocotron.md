@@ -7,9 +7,10 @@ Parent page: [[Base systems]]
 ##Checkout
 * Check out the code as mentioned in https://code.google.com/p/cocotron/source/checkout:
 
-        ~$ sudo aptitude -y install hgsvn
+        ~$ sudo aptitude -y install hgsvn mercurial
         ~$ cd develop/resources
         ~/develop/resources$ hg clone https://code.google.com/p/cocotron/
+
 
 ##External links
 * [Cocotron source](http://code.google.com/p/cocotron/source/browse/)
