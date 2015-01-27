@@ -9,7 +9,8 @@ Parent page: [[Install]]
     $ sudo aptitude -y install libx11-dev libxt-dev libxtst-dev libcairo2-dev liblcms1-dev
 
 * Then install the following:
-    * [[Install objc2 library in Ubuntu]]
+  * [[Install GNUstep Make package]]
+  * [[Install objc2 library in Ubuntu]]
 
 ##Installing libraries and frameworks
     
