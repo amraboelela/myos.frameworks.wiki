@@ -14,7 +14,7 @@ Parent page: [[Install]]
 
 ##Installing libraries and frameworks
     
-        myos/sdk/scripts$ ./libs-build.sh
+        myos/frameworks$ ./build.sh
 
 ##One by one frameworks install
 
