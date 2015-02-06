@@ -104,6 +104,8 @@
 		F5B716DC1A82ADF500DA002A /* Install-myOS-frameworks-in-Ubuntu.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-myOS-frameworks-in-Ubuntu.md"; sourceTree = "<group>"; };
 		F5B716DD1A82ADF500DA002A /* Install-objc2-library-in-Ubuntu.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-objc2-library-in-Ubuntu.md"; sourceTree = "<group>"; };
 		F5B716DE1A82ADF500DA002A /* yeecco.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = yeecco.md; sourceTree = "<group>"; };
+		F5B716DF1A84575C00DA002A /* Prepare-myOS-environment-in-Ubuntu.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Prepare-myOS-environment-in-Ubuntu.md"; sourceTree = "<group>"; };
+		F5B716E01A84575C00DA002A /* Run-examples-of-UIKit-in-Ubuntu.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Run-examples-of-UIKit-in-Ubuntu.md"; sourceTree = "<group>"; };
 		F5EE5A871A71C68A00EDA5E5 /* AppKit.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AppKit.md; sourceTree = "<group>"; };
 		F5EE5A881A71C68A00EDA5E5 /* Awk.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Awk.md; sourceTree = "<group>"; };
 		F5EE5A891A71C68A00EDA5E5 /* Compile-and-run-applications.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Compile-and-run-applications.md"; sourceTree = "<group>"; };
@@ -114,8 +116,6 @@
 		F5EE5A961A71C68A00EDA5E5 /* Install-libffi-in-NDK-environment.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-libffi-in-NDK-environment.md"; sourceTree = "<group>"; };
 		F5EE5A991A71C68A00EDA5E5 /* Linux.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Linux.md; sourceTree = "<group>"; };
 		F5EE5A9B1A71C68A00EDA5E5 /* OpenGLES-GLX.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "OpenGLES-GLX.md"; sourceTree = "<group>"; };
-		F5EE5A9C1A71C68A00EDA5E5 /* Prepare-myOS-environment.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Prepare-myOS-environment.md"; sourceTree = "<group>"; };
-		F5EE5A9D1A71C68A00EDA5E5 /* Run-examples-of-UIKit.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Run-examples-of-UIKit.md"; sourceTree = "<group>"; };
 		F5EE5A9E1A71C68A00EDA5E5 /* Sed.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Sed.md; sourceTree = "<group>"; };
 		F5EE5A9F1A71C68A00EDA5E5 /* Tr.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Tr.md; sourceTree = "<group>"; };
 		F5EE5AA01A71C68A00EDA5E5 /* Ubuntu.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Ubuntu.md; sourceTree = "<group>"; };
@@ -130,6 +130,8 @@
 		F522066819A6AE3600A96AA4 = {
 			isa = PBXGroup;
 			children = (
+				F5B716DF1A84575C00DA002A /* Prepare-myOS-environment-in-Ubuntu.md */,
+				F5B716E01A84575C00DA002A /* Run-examples-of-UIKit-in-Ubuntu.md */,
 				F5B716DB1A82ADF500DA002A /* Install-GNUstep-Make-package.md */,
 				F5B716DC1A82ADF500DA002A /* Install-myOS-frameworks-in-Ubuntu.md */,
 				F5B716DD1A82ADF500DA002A /* Install-objc2-library-in-Ubuntu.md */,
@@ -219,7 +221,6 @@
 				F5EE5A9B1A71C68A00EDA5E5 /* OpenGLES-GLX.md */,
 				F52206CE19A6AEC400A96AA4 /* OpenGLES.md */,
 				F52206CF19A6AEC400A96AA4 /* Pragma-mark.md */,
-				F5EE5A9C1A71C68A00EDA5E5 /* Prepare-myOS-environment.md */,
 				F52206D119A6AEC400A96AA4 /* Preparing-Android-environment.md */,
 				F52206D219A6AEC400A96AA4 /* Presentation-layer.md */,
 				F52206D319A6AEC400A96AA4 /* Presentation-tree.md */,
@@ -227,7 +228,6 @@
 				F52206D519A6AEC400A96AA4 /* Render-Tree.md */,
 				F52206D619A6AEC400A96AA4 /* Rendering.md */,
 				F52206D719A6AEC400A96AA4 /* Run-examples-of-Android-NDK.md */,
-				F5EE5A9D1A71C68A00EDA5E5 /* Run-examples-of-UIKit.md */,
 				F5EE5A9E1A71C68A00EDA5E5 /* Sed.md */,
 				F52206DA19A6AEC400A96AA4 /* Setup-Android-environment-from-source.md */,
 				F52206DB19A6AEC400A96AA4 /* Setup-Android-NDK-Objective-C-Environment.md */,
