@@ -54,8 +54,6 @@ Parent page: [[Install]]
 
         `export MYOS_PATH=~/myos`
 
-        `export LD_LIBRARY_PATH=~/myos/frameworks/libs`
-
   * Run:
 
         `~$ source .bashrc`
