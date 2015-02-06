@@ -43,7 +43,6 @@
 		F522069119A6AEC400A96AA4 /* CGImage.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = CGImage.md; sourceTree = "<group>"; };
 		F522069219A6AEC400A96AA4 /* CGLayer.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = CGLayer.md; sourceTree = "<group>"; };
 		F522069319A6AEC400A96AA4 /* Chameleon.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = Chameleon.md; sourceTree = "<group>"; };
-		F522069419A6AEC400A96AA4 /* Check-that-frameworks-are-installed-correctly.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Check-that-frameworks-are-installed-correctly.md"; sourceTree = "<group>"; };
 		F522069519A6AEC400A96AA4 /* Cocotron.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = Cocotron.md; sourceTree = "<group>"; };
 		F522069819A6AEC400A96AA4 /* Compositing.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = Compositing.md; sourceTree = "<group>"; };
 		F522069919A6AEC400A96AA4 /* CoreAnimation.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = CoreAnimation.md; sourceTree = "<group>"; };
@@ -68,7 +67,6 @@
 		F52206AE19A6AEC400A96AA4 /* Implicit-animation.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Implicit-animation.md"; sourceTree = "<group>"; };
 		F52206AF19A6AEC400A96AA4 /* Install-Android-environment.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Install-Android-environment.md"; sourceTree = "<group>"; };
 		F52206B019A6AEC400A96AA4 /* Install-Android-Lunarlander-example.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Install-Android-Lunarlander-example.md"; sourceTree = "<group>"; };
-		F52206BC19A6AEC400A96AA4 /* Install-myOS-frameworks.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Install-myOS-frameworks.md"; sourceTree = "<group>"; };
 		F52206C019A6AEC400A96AA4 /* Install.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = Install.md; sourceTree = "<group>"; };
 		F52206C119A6AEC400A96AA4 /* Instant-animation.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Instant-animation.md"; sourceTree = "<group>"; };
 		F52206C219A6AEC400A96AA4 /* Interface-Structure.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Interface-Structure.md"; sourceTree = "<group>"; };
@@ -102,18 +100,18 @@
 		F52206E519A6AEC400A96AA4 /* VSync.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = VSync.md; sourceTree = "<group>"; };
 		F52206E619A6AEC400A96AA4 /* Window-context.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Window-context.md"; sourceTree = "<group>"; };
 		F52206E819A6AEC400A96AA4 /* Yeecco's-StellaSDK.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Yeecco's-StellaSDK.md"; sourceTree = "<group>"; };
+		F5B716DB1A82ADF500DA002A /* Install-GNUstep-Make-package.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-GNUstep-Make-package.md"; sourceTree = "<group>"; };
+		F5B716DC1A82ADF500DA002A /* Install-myOS-frameworks-in-Ubuntu.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-myOS-frameworks-in-Ubuntu.md"; sourceTree = "<group>"; };
+		F5B716DD1A82ADF500DA002A /* Install-objc2-library-in-Ubuntu.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-objc2-library-in-Ubuntu.md"; sourceTree = "<group>"; };
+		F5B716DE1A82ADF500DA002A /* yeecco.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = yeecco.md; sourceTree = "<group>"; };
 		F5EE5A871A71C68A00EDA5E5 /* AppKit.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AppKit.md; sourceTree = "<group>"; };
 		F5EE5A881A71C68A00EDA5E5 /* Awk.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Awk.md; sourceTree = "<group>"; };
 		F5EE5A891A71C68A00EDA5E5 /* Compile-and-run-applications.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Compile-and-run-applications.md"; sourceTree = "<group>"; };
 		F5EE5A8A1A71C68A00EDA5E5 /* Compile-and-run-tools.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Compile-and-run-tools.md"; sourceTree = "<group>"; };
 		F5EE5A8C1A71C68A00EDA5E5 /* Design-guidelines.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Design-guidelines.md"; sourceTree = "<group>"; };
 		F5EE5A8D1A71C68A00EDA5E5 /* Grep.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Grep.md; sourceTree = "<group>"; };
-		F5EE5A901A71C68A00EDA5E5 /* Install-CoreFoundation-framework.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-CoreFoundation-framework.md"; sourceTree = "<group>"; };
 		F5EE5A911A71C68A00EDA5E5 /* Install-examples-libraries.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-examples-libraries.md"; sourceTree = "<group>"; };
-		F5EE5A951A71C68A00EDA5E5 /* Install-IOKit-framework.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-IOKit-framework.md"; sourceTree = "<group>"; };
 		F5EE5A961A71C68A00EDA5E5 /* Install-libffi-in-NDK-environment.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-libffi-in-NDK-environment.md"; sourceTree = "<group>"; };
-		F5EE5A971A71C68A00EDA5E5 /* Install-objc2-library.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-objc2-library.md"; sourceTree = "<group>"; };
-		F5EE5A981A71C68A00EDA5E5 /* Install-OpenGLES-framework.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Install-OpenGLES-framework.md"; sourceTree = "<group>"; };
 		F5EE5A991A71C68A00EDA5E5 /* Linux.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Linux.md; sourceTree = "<group>"; };
 		F5EE5A9B1A71C68A00EDA5E5 /* OpenGLES-GLX.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "OpenGLES-GLX.md"; sourceTree = "<group>"; };
 		F5EE5A9C1A71C68A00EDA5E5 /* Prepare-myOS-environment.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Prepare-myOS-environment.md"; sourceTree = "<group>"; };
@@ -132,6 +130,10 @@
 		F522066819A6AE3600A96AA4 = {
 			isa = PBXGroup;
 			children = (
+				F5B716DB1A82ADF500DA002A /* Install-GNUstep-Make-package.md */,
+				F5B716DC1A82ADF500DA002A /* Install-myOS-frameworks-in-Ubuntu.md */,
+				F5B716DD1A82ADF500DA002A /* Install-objc2-library-in-Ubuntu.md */,
+				F5B716DE1A82ADF500DA002A /* yeecco.md */,
 				F522067019A6AEC400A96AA4 /* Android-design.md */,
 				F522067119A6AEC400A96AA4 /* Android-kernel.md */,
 				F522067219A6AEC400A96AA4 /* Android-NDK-Objective-C.md */,
@@ -169,7 +171,6 @@
 				F522069119A6AEC400A96AA4 /* CGImage.md */,
 				F522069219A6AEC400A96AA4 /* CGLayer.md */,
 				F522069319A6AEC400A96AA4 /* Chameleon.md */,
-				F522069419A6AEC400A96AA4 /* Check-that-frameworks-are-installed-correctly.md */,
 				F522069519A6AEC400A96AA4 /* Cocotron.md */,
 				F5EE5A891A71C68A00EDA5E5 /* Compile-and-run-applications.md */,
 				F5EE5A8A1A71C68A00EDA5E5 /* Compile-and-run-tools.md */,
@@ -199,13 +200,8 @@
 				F52206AE19A6AEC400A96AA4 /* Implicit-animation.md */,
 				F52206AF19A6AEC400A96AA4 /* Install-Android-environment.md */,
 				F52206B019A6AEC400A96AA4 /* Install-Android-Lunarlander-example.md */,
-				F5EE5A901A71C68A00EDA5E5 /* Install-CoreFoundation-framework.md */,
 				F5EE5A911A71C68A00EDA5E5 /* Install-examples-libraries.md */,
-				F5EE5A951A71C68A00EDA5E5 /* Install-IOKit-framework.md */,
 				F5EE5A961A71C68A00EDA5E5 /* Install-libffi-in-NDK-environment.md */,
-				F52206BC19A6AEC400A96AA4 /* Install-myOS-frameworks.md */,
-				F5EE5A971A71C68A00EDA5E5 /* Install-objc2-library.md */,
-				F5EE5A981A71C68A00EDA5E5 /* Install-OpenGLES-framework.md */,
 				F52206C019A6AEC400A96AA4 /* Install.md */,
 				F52206C119A6AEC400A96AA4 /* Instant-animation.md */,
 				F52206C219A6AEC400A96AA4 /* Interface-Structure.md */,
