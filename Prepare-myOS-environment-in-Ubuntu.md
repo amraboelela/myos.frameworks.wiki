@@ -56,6 +56,8 @@ Parent page: [[Install]]
 
         `export LD_LIBRARY_PATH=/usr/local/lib`
 
+        `export DISPLAY=:0`
+
   * Run:
 
         `~$ source .bashrc`
