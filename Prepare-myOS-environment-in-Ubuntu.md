@@ -5,8 +5,10 @@ Parent page: [[Install]]
 * Choose "Fixed size storage" and not "Dynamically expanding storage"
 * You might want to put the size for the Hard disk to be 10 GB instead of the default 8 GB.
 * In order to be able to ssh from mac to Ubunut virtual machine:
-    * From menu, Click Virtual Machine > Preferences > Network > Host-only Networks, click on the add icon, then you should see vboxnet0
+    * Turn off Ubuntu virtual machine
+    * From menu, Click VirtualBox > Preferences > Network > Host-only Networks, click on the add icon, then you should see vboxnet0
     * Click Settings > Network, click "Adapter 2" , click on "Enable Network Adapter", then choose Attached to: "Host-only Adapter", click OK.
+    * Click Start to restark your Ubuntu virtual machine
 
 ##Install required packages
 * Install aptitude, which will be used in installing other packages later.
