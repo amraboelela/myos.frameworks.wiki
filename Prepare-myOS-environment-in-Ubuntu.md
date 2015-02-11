@@ -23,9 +23,10 @@ Parent page: [[Install]]
 
         $ sudo aptitude install openssh-server 
 
+* Turn off Ubuntu virtual machine, then start it again.
 * Now from your Mac terminal, you can do ssh:
 
-        ~$ ssh <machine name>.local 
+        ~$ ssh <username>@<machine name>.local 
 
 * Then continue installing following packages:
 
