@@ -25,7 +25,7 @@ Parent page: [[Install]]
 
 * Now from your Mac terminal, you can do ssh:
 
-        ~$ ssh vuamr.local 
+        ~$ ssh <machine name>.local 
 
 * Then continue installing following packages:
 
