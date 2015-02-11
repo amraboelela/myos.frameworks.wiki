@@ -5,6 +5,7 @@ Parent page: [[Install]]
 * Choose "Fixed size storage" and not "Dynamically expanding storage"
 * You might want to put the size for the Hard disk to be 10 GB instead of the default 8 GB.
 * In VirtualBox, Settings > System > Processors > Execution Cap: set it to 100%
+* In VirtualBox, Settings > Network > Adapter 1 > Attached to: set it to NAT
 * In order to be able to ssh from mac to Ubunut virtual machine:
     * Turn off Ubuntu virtual machine
     * From menu, Click VirtualBox > Preferences > Network > Host-only Networks, click on the add icon, then you should see vboxnet0
