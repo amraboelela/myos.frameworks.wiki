@@ -13,7 +13,7 @@ Parent page: [[Install]]
     * Click Start to restark your Ubuntu virtual machine
 
 ##Install required packages
-* WARNING: DO NOT do `sudo apt-get update` as new X11 version 10.1.3 have lots of issue
+* WARNING: DO NOT do `sudo apt-get update` as X11 packages version 10.1.3 have lots of issues
 * Install aptitude, which will be used in installing other packages later.
 
         $ sudo apt-get install aptitude
