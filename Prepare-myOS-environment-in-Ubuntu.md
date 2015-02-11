@@ -9,7 +9,7 @@ Parent page: [[Install]]
 * In order to be able to ssh from mac to Ubunut virtual machine:
     * Turn off Ubuntu virtual machine
     * From menu, Click VirtualBox > Preferences > Network > Host-only Networks, click on the add icon, then you should see vboxnet0
-    * Click Settings > Network, click "Adapter 2" , click on "Enable Network Adapter", then choose Attached to: "Host-only Adapter", click OK.
+    * Click Settings > Network, click "Adapter 2" , click on "Enable Network Adapter", then choose Attached to: "Host-only Adapter", then click Advanced, and check "Cable Connected" checkbox, then click OK.
     * Click Start to restark your Ubuntu virtual machine
 
 ##Install required packages
