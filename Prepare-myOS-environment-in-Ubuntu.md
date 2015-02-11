@@ -4,6 +4,7 @@ Parent page: [[Install]]
 * To run Ubuntu as a virtual machine inside Mac OSX, check: [How to set up Ubuntu Linux on a Mac](http://www.tuaw.com/2009/09/07/how-to-set-up-ubuntu-linux-on-a-mac-its-easy-and-free/)
 * Choose "Fixed size storage" and not "Dynamically expanding storage"
 * You might want to put the size for the Hard disk to be 10 GB instead of the default 8 GB.
+* In VirtualBox, Settings > System > Processors > Execution Cap: set it to 100%
 * In order to be able to ssh from mac to Ubunut virtual machine:
     * Turn off Ubuntu virtual machine
     * From menu, Click VirtualBox > Preferences > Network > Host-only Networks, click on the add icon, then you should see vboxnet0
