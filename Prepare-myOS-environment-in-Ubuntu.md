@@ -1,6 +1,6 @@
 Parent page: [[Install]]
 
-* The instructions in here are based on Linux Ubuntu, to install Ubuntu, go to: [www.ubuntu.com](http://www.ubuntu.com)
+* Install Ubuntu 12.04.5 Desktop (64-bit) from: [Ubuntu Alternative downloads](http://www.ubuntu.com/download/alternative-downloads)
 * To run Ubuntu as a virtual machine inside Mac OSX, check: [How to set up Ubuntu Linux on a Mac](http://www.tuaw.com/2009/09/07/how-to-set-up-ubuntu-linux-on-a-mac-its-easy-and-free/)
 * Choose "Fixed size storage" and not "Dynamically expanding storage"
 * You might want to put the size for the Hard disk to be 10 GB instead of the default 8 GB.
