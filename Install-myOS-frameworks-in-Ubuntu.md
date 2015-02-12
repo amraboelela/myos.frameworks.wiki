@@ -2,17 +2,9 @@ Parent page: [[Install]]
 
 * Install clang: http://llvm.org/apt
 
-  * main
-
-    `$ sudo add-apt-repository 'deb http://llvm.org/apt/precise/ llvm-toolchain-precise main'`
-
-  * 3.4
-
-    `$ sudo add-apt-repository 'deb http://llvm.org/apt/precise/ llvm-toolchain-precise-3.4 main'`
-
-  * Common
-
-    `$ sudo add-apt-repository 'deb http://ppa.launchpad.net/ubuntu-toolchain-r/test/ubuntu precise main'`
+        $ sudo add-apt-repository 'deb http://llvm.org/apt/precise/ llvm-toolchain-precise main'
+        $ sudo add-apt-repository 'deb http://llvm.org/apt/precise/ llvm-toolchain-precise-3.4 main'
+        $ sudo add-apt-repository 'deb http://ppa.launchpad.net/ubuntu-toolchain-r/test/ubuntu precise main'
 
 * Install those packages:
 
