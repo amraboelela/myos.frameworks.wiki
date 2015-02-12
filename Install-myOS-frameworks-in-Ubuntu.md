@@ -6,19 +6,9 @@ Parent page: [[Install]]
 
     `$ sudo add-apt-repository 'deb http://llvm.org/apt/precise/ llvm-toolchain-precise main'`
 
-    `$ sudo add-apt-repository 'deb-src http://llvm.org/apt/precise/ llvm-toolchain-precise main'`
-
   * 3.4
 
     `$ sudo add-apt-repository 'deb http://llvm.org/apt/precise/ llvm-toolchain-precise-3.4 main'`
-
-    `$ sudo add-apt-repository 'deb-src http://llvm.org/apt/precise/ llvm-toolchain-precise-3.4 main'`
-
-  * 3.5
-
-    `$ sudo add-apt-repository 'deb http://llvm.org/apt/precise/ llvm-toolchain-precise-3.5 main'`
-
-    `$ sudo add-apt-repository 'deb-src http://llvm.org/apt/precise/ llvm-toolchain-precise-3.5 main'`
 
   * Common
 
