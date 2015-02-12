@@ -1,6 +1,6 @@
 Parent page: [[Install]]
 
-* Install clang: [http://llvm.org/apt]
+* Install clang: http://llvm.org/apt
 * Install those packages:
 
         $ sudo aptitude install -y libz-dev libicu-dev
