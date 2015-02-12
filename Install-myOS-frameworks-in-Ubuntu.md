@@ -2,7 +2,6 @@ Parent page: [[Install]]
 
 * Install those packages:
 
-        $ sudo aptitude install -y clang
         $ sudo aptitude install -y libz-dev libicu-dev
         $ sudo aptitude install -y libffcall1-dev libffcall1 libffi-dev libxml2-dev clang
         $ sudo aptitude install -y libtiff-dev libjpeg-dev
