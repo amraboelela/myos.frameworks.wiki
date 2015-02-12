@@ -69,10 +69,8 @@ Parent page: [[Install]]
 ##GNUstep
 * Create develop/resources directories:
 
-        ~$ mkdir develop
-        ~$ cd develop/
-        develop$ mkdir resources
-        develop$ cd resources/
+        ~$ mkdir resources
+        ~$ cd resources/
 
 * Get the source code of gnustep frameworks:
 
