@@ -29,6 +29,7 @@ Parent page: [[Install]]
 
         ~$ ssh <username>@<machine name>.local 
 
+* [Screen Resolution Problem with Ubuntu 14.04 and VirtualBox](http://askubuntu.com/questions/451805/screen-resolution-problem-with-ubuntu-14-04-and-virtualbox)
 * Then continue installing following packages:
 
         ~$ sudo aptitude -y install vim git-core git-doc git-gui git subversion lsb-core 
