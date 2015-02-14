@@ -2,8 +2,8 @@ Parent page: [[Install]]
 
 * Install those packages:
 
-        $ sudo aptitude install clang-3.4
-        usr/bin$ sudo ln -s ../lib/llvm-3.4/bin/clang clang
+        $ sudo aptitude install clang-3.7
+        usr/bin$ sudo ln -s ../lib/llvm-3.7/bin/clang clang
         $ sudo aptitude install -y libz-dev libicu-dev
         $ sudo aptitude install -y libffcall1-dev libffcall1 libffi-dev libxml2-dev
         $ sudo aptitude install -y libtiff-dev libjpeg-dev
