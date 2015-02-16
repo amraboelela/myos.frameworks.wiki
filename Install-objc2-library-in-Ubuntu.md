@@ -2,9 +2,7 @@ Parent page: [[Install myOS frameworks in Ubuntu]]
 
 * Make
 
-        gnustep/dev-libs/libobjc2$ make
-        gnustep/dev-libs/libobjc2$ sudo make install
-
-* Reconfigure make:
-
-        gnustep/core/make$ CC=clang ./configure
+        gnustep/dev-libs/libobjc2$ mkdir Build
+        gnustep/dev-libs/libobjc2$ cd Build
+        gnustep/dev-libs/libobjc2/Build $ cmake .. -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++
+        gnustep/dev-libs/libobjc2$ make && sudo -E make install
