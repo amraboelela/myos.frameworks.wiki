@@ -82,11 +82,6 @@ Parent page: [[Install]]
 
         resources$ svn co http://svn.gna.org/svn/gnustep/modules gnustep
 
-* If resources/gnustep already exists then:
-
-        gnustep/core$ svn up
-        gnustep/dev-libs$ svn up
-
 ##myOS
 
 * Create myos directory:
