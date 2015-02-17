@@ -110,6 +110,3 @@ Parent page: [[Install]]
   * Edit config.sh file and choose the right values for your environment by commenting and uncommenting lines, then save
 
          `~/myos/sdk$ vim config.sh`
-
-##Xcode
-* Prepare your Xcode, check: [[Using Xcode]]
