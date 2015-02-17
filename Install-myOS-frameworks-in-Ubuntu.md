@@ -19,7 +19,7 @@ Parent page: [[Install]]
         $ sudo aptitude install -y libffcall1-dev libffcall1 libffi-dev libxml2-dev
         $ sudo aptitude install -y libtiff-dev libjpeg-dev
         $ sudo aptitude install -y libx11-dev libxt-dev libxtst-dev libcairo2-dev liblcms1-dev
-        $ sudo aptitude install -y libgl1-mesa-dev mesa-common-dev libegl1-mesa-dev mesa-utils
+        $ sudo aptitude install -y libgl1-mesa-dev mesa-common-dev libegl1-mesa-dev mesa-utils libgles2-mesa-dev
 
 * [[Install GNUstep Make package]]
 
