@@ -21,7 +21,6 @@ Parent page: [[Install]]
 
         $ sudo apt-get install openssh-server 
 
-* Restart Ubuntu virtual machine.
 * Now from your Mac terminal, you can do ssh:
 
         ~$ ssh <username>@<machine name>.local 
@@ -34,6 +33,7 @@ Parent page: [[Install]]
 
         ~$ sudo apt-get install virtualbox-guest-dkms virtualbox-guest-utils virtualbox-guest-x11
 
+* Restart Ubuntu virtual machine.
 * To fix [GLX visual issue in Ubuntu 12.04](http://askubuntu.com/questions/475972/error-couldnt-find-rgb-glx-visual-or-fbconfig-ubuntu-12-04)
 
         ~$ sudo apt-get remove --purge xserver-xorg
