@@ -16,18 +16,19 @@ Parent page: [[Install]]
 
 ##Install required packages
 * WARNING: DO NOT do `sudo apt-get update` as X11 packages version 10.1.3 have lots of issues
-* Install aptitude, which will be used in installing other packages later.
 
-        $ sudo apt-get install aptitude
+* Install the following package:
 
-* Install the following packages:
-
-        $ sudo aptitude install openssh-server 
+        $ sudo apt-get install openssh-server 
 
 * Turn off Ubuntu virtual machine, then start it again.
 * Now from your Mac terminal, you can do ssh:
 
         ~$ ssh <username>@<machine name>.local 
+
+* Install aptitude, which will be used in installing other packages later.
+
+        $ sudo apt-get install aptitude
 
 * [Screen Resolution Problem with Ubuntu and VirtualBox](http://askubuntu.com/questions/451805/screen-resolution-problem-with-ubuntu-14-04-and-virtualbox)
 
