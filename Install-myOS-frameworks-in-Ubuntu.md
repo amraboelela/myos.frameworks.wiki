@@ -25,11 +25,6 @@ Parent page: [[Install]]
 
 * [[Install objc2 library in Ubuntu]]
 
-* [Screen Resolution Problem with Ubuntu and VirtualBox](http://askubuntu.com/questions/451805/screen-resolution-problem-with-ubuntu-14-04-and-virtualbox)
-
-        ~$ sudo apt-get install virtualbox-guest-dkms virtualbox-guest-utils virtualbox-guest-x11
-
-* Restart Ubuntu virtual machine.
 * To fix [GLX visual issue in Ubuntu 12.04](http://askubuntu.com/questions/475972/error-couldnt-find-rgb-glx-visual-or-fbconfig-ubuntu-12-04)
 
         ~$ sudo apt-get remove --purge xserver-xorg
