@@ -21,7 +21,7 @@ Parent page: [[Install]]
 
         $ sudo apt-get install openssh-server 
 
-* Turn off Ubuntu virtual machine, then start it again.
+* Restart Ubuntu virtual machine.
 * Now from your Mac terminal, you can do ssh:
 
         ~$ ssh <username>@<machine name>.local 
