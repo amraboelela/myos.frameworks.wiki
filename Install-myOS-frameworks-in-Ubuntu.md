@@ -8,6 +8,9 @@ Parent page: [[Install]]
         $ sudo add-apt-repository 'deb http://ppa.launchpad.net/ubuntu-toolchain-r/test/ubuntu precise main'
         $ wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key|sudo apt-key add -
         $ sudo aptitude install clang-3.7
+        $ cd /usr/bin
+        usr/bin$ sudo ln -s clang-3.7 clang
+        usr/bin$ sudo ln -s clang++-3.7 clang++
 
 * Install those packages:
 
