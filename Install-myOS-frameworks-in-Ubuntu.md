@@ -1,6 +1,7 @@
 Parent page: [[Install]]
 
 * Install clang:
+
         $ sudo aptitude install clang-3.4
         $ cd /usr/bin
         usr/bin$ sudo ln -s clang-3.4 clang
