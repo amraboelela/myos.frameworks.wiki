@@ -6,7 +6,6 @@ Parent page: [[Install]]
 * You might want to put the size for the Hard disk to be 10 GB instead of the default 8 GB.
 * In VirtualBox, Settings > System > Processors > Execution Cap: set it to 100%
 * In VirtualBox, Settings > Display > Video Memory: set it to 64MB
-* In VirtualBox, Settings > Display: Choose Enable 3D Acceleration
 * In VirtualBox, Settings > Network > Adapter 1 > Attached to: set it to NAT
 * In order to be able to ssh from mac to Ubunut virtual machine:
     * Turn off Ubuntu virtual machine
