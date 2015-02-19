@@ -1,14 +1,8 @@
 Parent page: [[Install]]
 
-* Install clang:
-
-        $ sudo aptitude install clang-3.4
-        $ cd /usr/bin
-        usr/bin$ sudo ln -s clang-3.4 clang
-        usr/bin$ sudo ln -s clang++-3.4 clang++
-
 * Install those packages:
 
+        $ sudo aptitude install clang-3.4
         $ sudo aptitude install -y libz-dev libicu-dev
         $ sudo aptitude install -y libffcall1-dev libffcall1 libffi-dev libxml2-dev
         $ sudo aptitude install -y libtiff-dev libjpeg-dev
