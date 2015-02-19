@@ -13,13 +13,6 @@ Parent page: [[Install]]
 
 * [[Install objc2 library in Ubuntu]]
 
-* To fix [GLX visual issue in Ubuntu 12.04](http://askubuntu.com/questions/475972/error-couldnt-find-rgb-glx-visual-or-fbconfig-ubuntu-12-04)
-
-        ~$ sudo apt-get remove --purge xserver-xorg
-        ~$ sudo apt-get install xserver-xorg
-        ~$ sudo dpkg-reconfigure xserver-xorg
-        ~$ sudo reboot
-
 * Install myos frameworks:
     
         myos/frameworks$ ./build.sh
