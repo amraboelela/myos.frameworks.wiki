@@ -82,30 +82,3 @@ Parent page: [[Install]]
 * Get the source code of gnustep frameworks:
 
         resources$ svn co http://svn.gna.org/svn/gnustep/modules gnustep
-
-##myOS
-
-* Create myos directory:
-
-        ~$ mkdir myos
-        ~$ cd myos
-        ~/myos$
-
-* Clone myOS repositories:
-
-        ~/myos$ git clone git@github.com:amraboelela/myos.frameworks frameworks
-        ~/myos$ git clone git@github.com:amraboelela/myos.applications applications
-        ~/myos$ git clone git@github.com:amraboelela/myos.sdk sdk
-        ~/myos$ git clone git@github.com:amraboelela/myos.examples examples
-        ~/myos$ git clone git@github.com:amraboelela/myos.myapps myapps
-        ~/myos$ git clone git@github.com:amraboelela/myos.libraries libraries
-        ~/myos$ git clone git@github.com:amraboelela/myos.frameworks.wiki wiki-frameworks
-
-* Generate config.sh file:
-  * Copy config.sh.CopyMe file:
-
-        `~/myos/sdk$ cp config.sh.CopyMe config.sh`
-
-  * Edit config.sh file and choose the right values for your environment by commenting and uncommenting lines, then save
-
-         `~/myos/sdk$ vim config.sh`
