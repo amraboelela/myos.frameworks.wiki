@@ -1,6 +1,2 @@
-* [[Install]]
-* [[Base systems]]
-* [[Design]]
-* [[Frameworks]]
-* [[Examples]]
-* [[Developing]]
+Go to:
+[myos.wiki](https://github.com/amraboelela/myos/wiki)
